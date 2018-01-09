@@ -1,5 +1,8 @@
 # ¿Cómo funciona el juego?
 Algunos de los comandos más importantes que realiza el juego 
+<kbd></kbd><kbd>d</kbd>
+
+<kbd>a</kbd><kbd>s</kbd><kbd>d</kbd>
 
 <kbd>Esc</kbd>: Salir del juego
 
