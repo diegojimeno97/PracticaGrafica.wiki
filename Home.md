@@ -1,4 +1,4 @@
-# ¿Cómo funciona el juego?
+# Instrucciones de uso:
 Algunos de los comandos más importantes que realiza el juego
 
 <kbd>Esc</kbd>: Salir del juego
@@ -14,3 +14,10 @@ Algunos de los comandos más importantes que realiza el juego
 <kbd>Ratón</kbd>: Girar hacia cualquier dirección
 
 <kbd>Click izquierdo</kbd>: El jugador se desplaza más rápido, pudiendo ascender por las escaleras
+
+# Funcionamiento del juego
+El juego muestra el avance del día y noche actual en el cual:
+* Empieza a amanecer a las 9 hasta las 10 de la mañana
+* El sol se pone desde las 9 hasta las 10 de la noche
+
+Además cada emite sonidos diferentes dependiendo de la hora del día.
