@@ -1,6 +1,8 @@
 # ¿Cómo funciona el juego?
 <kbd>Esc</kbd>: Salir del juego
+
 <kbd>w</kbd>: El jugador se desplaza hacia adelante
+
 <kbd>a</kbd>
 <kbd>s</kbd>
 <kbd>d</kbd>
