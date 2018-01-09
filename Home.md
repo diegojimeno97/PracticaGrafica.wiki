@@ -1,2 +1,1 @@
-Introducción:
-
+¿Cómo lo hemos hecho?
