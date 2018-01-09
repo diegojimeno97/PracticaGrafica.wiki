@@ -13,4 +13,4 @@ Algunos de los comandos más importantes que realiza el juego
 
 <kbd>Ratón</kbd>: Girar hacia cualquier dirección
 
-<kbd>Click izquierdo</kbd>: El jugador se desplaza más rápido
+<kbd>Click izquierdo</kbd>: El jugador se desplaza más rápido, pudiendo ascender por las escaleras
