@@ -1,6 +1,5 @@
-[1.Instrucciones de Funcionamiento](https://github.com/diegojimeno97/PracticaGrafica/wiki/1-Information)
-
-[2.Diseño e Implementación](https://github.com/diegojimeno97/PracticaGrafica/wiki/2-Implementation)
+1. [Instrucciones de Funcionamiento](https://github.com/diegojimeno97/PracticaGrafica/wiki/1-Information)
+2. [Diseño e Implementación](https://github.com/diegojimeno97/PracticaGrafica/wiki/2-Implementation)
 
 [3.Planficación](https://github.com/diegojimeno97/PracticaGrafica/wiki/3-Planning)
 
