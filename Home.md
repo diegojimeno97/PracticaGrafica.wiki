@@ -1,1 +1,1 @@
-d
+¿Qué hemos hecho? ¿Cómo lo hemos hecho?
