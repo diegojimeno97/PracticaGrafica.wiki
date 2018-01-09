@@ -1,1 +1,1 @@
-¿Cómo lo hemos hecho?
+¿Qué hemos hecho?
