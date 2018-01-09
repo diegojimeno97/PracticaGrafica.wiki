@@ -10,5 +10,5 @@ Algunos de los motivos por los que el proyecto se extendió tanto fueron:
 2. Problemas con las texturas importadas, errores que había que solucionar.
 3. El intento de añadir un personaje visto en 3º persona, con sus animaciones correspondientes para el movimiento. Primero debíamos hacer el esqueleto que había que asociar al modelo, crear la animación, y después añadirlo a Maratis.
 
-Toda la información de proceso de implentación está accesible [aquí](https://github.com/diegojimeno97/PracticaGrafica/network).
+Toda la información de proceso de implentación está accesible [aquí](https://github.com/diegojimeno97/PracticaGrafica/network) (cada vez que se añadía modelos o se alteraba el proyecto).
 
