@@ -1,4 +1,4 @@
-* Ángel: https://www.3dcadbrowser.com/download.aspx?3dmodel=42366 /*No es de donde lo saqué pero es la misma figura*/
+* Ángel: https://graphics.stanford.edu/projects/mich/mgantry-in-lab/mgantry-in-lab.html by University of Stanford
 * Catedral: https://www.blendswap.com/blends/view/75990
     by Daniel74
 * Casa1: 
