@@ -1,5 +1,3 @@
-instrucciones
-
 * Ángel: 
 * Catedral: 
 * Casa1: 
