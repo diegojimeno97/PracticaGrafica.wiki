@@ -20,4 +20,4 @@ El juego muestra el avance del día y noche actual en el cual:
 * Empieza a amanecer a las 9 hasta las 10 de la mañana
 * El sol se pone desde las 21 hasta las 22 de la noche
 
-Además cada emite sonidos diferentes dependiendo de la hora del día.
+Además cada cierto tiempo emite sonidos diferentes dependiendo de si es de día o de noche.
