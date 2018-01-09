@@ -1,1 +1,0 @@
-[ñá](https://github.com/diegojimeno97/PracticaGrafica/wiki/P1-Implementation)
