@@ -3,14 +3,14 @@ Algunos de los comandos más importantes que realiza el juego
 
 <kbd>Esc</kbd>: Salir del juego
 
-<kbd>w</kbd>: El jugador se desplaza hacia adelante
+<kbd>w</kbd>: Ir hacia adelante
 
-<kbd>a</kbd>: 
+<kbd>s</kbd>: Ir hacia atrás  
 
-<kbd>s</kbd>: 
+<kbd>a</kbd>: Ir hacia la izquierda
 
-<kbd>d</kbd>: 
+<kbd>d</kbd>: Ir hacia la derecha
 
-<kbd>Ratón</kbd>: 
+<kbd>Ratón</kbd>: Girar hacia cualquier dirección
 
-<kbd>Click derecho</kbd>: 
+<kbd>Click derecho del ratón</kbd>: El jugador se desplaza más rápido
