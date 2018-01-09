@@ -1,10 +1,6 @@
 # ¿Cómo funciona el juego?
 Algunos de los comandos más importantes que realiza el juego
 
-<kbd></kbd><kbd>d</kbd>
-
-<kbd>a</kbd><kbd>s</kbd><kbd>d</kbd>
-
 <kbd>Esc</kbd>: Salir del juego
 
 <kbd>w</kbd>: Ir hacia adelante
@@ -17,4 +13,4 @@ Algunos de los comandos más importantes que realiza el juego
 
 <kbd>Ratón</kbd>: Girar hacia cualquier dirección
 
-<kbd>Click derecho del ratón</kbd>: El jugador se desplaza más rápido
+<kbd>Click izquierdo</kbd>: El jugador se desplaza más rápido
