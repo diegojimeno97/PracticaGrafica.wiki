@@ -4,3 +4,5 @@ Bienvenido a la Wiki de nuestra proyecto. Puede visitar las siguientes páginas,
 3. [Planficación](https://github.com/diegojimeno97/PracticaGrafica/wiki/3-Planning)
 4. [Descargas](https://github.com/diegojimeno97/PracticaGrafica/wiki/4-Downloads)
 5. [Licencias](https://github.com/diegojimeno97/PracticaGrafica/wiki/5-License)
+
+Estas páginas estan siempre disponibles en la barra derecha.
