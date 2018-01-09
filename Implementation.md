@@ -1,7 +1,7 @@
 # ¿Qué hemos hecho?
 El proyecto consta de dos partes bien diferenciadas, la primera de modelado en Blender y la segunda de creación de entorno y programación del motor de juego en Maratis.
 El juego consiste en un escenario de ambientación medieval/renacentista, donde el usuario controla al personaje en primera persona que puede caminar libremente.
-La zona es un pequeño poblado dentro de una muralla, y con un pequeño bosque exterior.
+La zona es un pequeño poblado dentro de una muralla, y con un pequeño bosque.
 
 # ¿Cómo se hizo?
 Como hemos comentado, el proyecto tiene dos partes, que serán descritas a continuación:
@@ -9,16 +9,20 @@ Como hemos comentado, el proyecto tiene dos partes, que serán descritas a conti
 Al comienzo del proyecto, la intención era crear nuestros propios modelos e introducirlos en el motor de Maratis, pero tras un periodo de aprendizaje de Blender, y darnos cuenta lo costoso que era, descubrimos que no era viable hacer la totalidad de los modelos desde el inicio.
 Los modelos 3D, fueron seleccionados de Internet, de páginas que suministraban modelos con licencias de uso libre.
 El uso de modelos externos no fue fácil debido a las exigencias de Maratis, y hubo que hacer una gran variedad de tareas:
-1. Comprobar que el modelo esté correcto.
-2. Añadir texturas a modelos que no tuviesen y corregir las defectuosas.
-3. Corregir problemas de texturas derivados del uso en Maratis, algo que llevó mucho tiempo y esfuerzo debido a lo restrictivo que es Maratis en este sentido. Las texturas deben tener ciertas propiedades de cierta forma, y las capas estar en el orden estricto que obliga Maratis.
+1. Comprobar que el modelo esté adaptado y programado para Blender, en caso contrario importarlo adecuadamente.
+2. Añadir texturas a aquellos modelos que no tuviesen y corregir las defectos tanto de modelado, cómo de texturas.
+3. Corregir problemas de texturas derivados del uso en Maratis, algo que llevó mucho tiempo y esfuerzo debido a lo restrictivo que es Maratis en este sentido. Los materiales deben tener ajustados correctamente un conjuto propiedades (de manera muy restringida) y las capas estar en el orden estricto que obliga Maratis.
 4. Ajustar los tamaños de los modelos para que estén en la misma escala relativa.
 
-El entorno(suelo, cielo, y limitaciones como el acantilado) fué hecho completamente desde 0 en blender, con sus correspondientes texturas. 
+El entorno(suelo, cielo, y limitaciones de áreas) fué hecho completamente desde el inicio en blender, con sus correspondientes texturas. 
 
 ## Maratis
-El motor de juego Maratis y sus peculiaridades, nos dieron los problemas con las texturas mencionados anteriormente, que hacían que los modelos se viesen completamente opacos, oscuros, y que reflejaban la luz.
-Tras solucionarlos, pudimos centrarnos en el modelado, los tamaños y la programación en Maratis mediante el lenguaje de programación Lua.
+El motor de juego Maratis y sus peculiaridades, nos dieron los problemas con las texturas mencionados anteriormente, que hacían que los modelos se viesen completamente opacos, oscuros, y que reflejaran la luz.
+
+
+
+
+
 Creamos las siguientes características:
 - Agrupación de todos los modelos creando el escenario:
 - Jugador:
