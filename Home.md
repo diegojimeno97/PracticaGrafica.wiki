@@ -18,6 +18,6 @@ Algunos de los comandos más importantes que realiza el juego
 # Funcionamiento del juego
 El juego muestra el avance del día y noche actual en el cual:
 * Empieza a amanecer a las 9 hasta las 10 de la mañana
-* El sol se pone desde las 9 hasta las 10 de la noche
+* El sol se pone desde las 21 hasta las 22 de la noche
 
 Además cada emite sonidos diferentes dependiendo de la hora del día.
