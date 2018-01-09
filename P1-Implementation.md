@@ -1,6 +1,6 @@
 # ¿Qué hemos hecho?
 El proyecto consta de dos partes bien diferenciadas, la primera de modelado en Blender y la segunda de creación de entorno y programación del motor de juego en Maratis.
-El juego consiste en un escenario de ambientación medieval/renacentista, donde el usuario controla al personaje en primera persona, puede caminar libremente por él.
+El juego consiste en un escenario de ambientación medieval/renacentista, donde el usuario controla al personaje en primera persona que puede caminar libremente por él.
 La zona es un pequeño poblado dentro de una muralla, y con un pequeño bosque exterior.
 
 # ¿Cómo se hizo?
