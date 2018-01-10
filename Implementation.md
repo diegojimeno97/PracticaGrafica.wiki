@@ -40,6 +40,7 @@ Para realizar el movimiento en realidad lo que se desplaza es el objeto "Jugador
 
 ![Diagrama UML](https://i.imgur.com/0ABOLZq.png)
 
+
 ### Limitaciones en el mapa
 Alrededor del mapa se ha bloqueado el acceso a los lugares que se consideran lejanos para mostrar cierta distancia con el fondo. Son bloques en los que si se entra en contacto con ellos el editor da un efecto de niebla y cuando se aleja desaparece. La niebla en realidad es un efecto de la cámara, que hace que se vea el entorno de diferente forma, según el tiempo en el que se esté en contacto con el bloque aumentará más la niebla hasta alcanzar un cierto límite (se sigue una proporción lineal)
 
