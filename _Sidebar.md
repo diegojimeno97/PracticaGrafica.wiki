@@ -2,4 +2,4 @@
 2. [Diseño e Implementación](https://github.com/diegojimeno97/PracticaGrafica/wiki/Implementation)
 3. [Planficación](https://github.com/diegojimeno97/PracticaGrafica/wiki/Planning)
 4. [Descargas](https://github.com/diegojimeno97/PracticaGrafica/wiki/Downloads)
-5. [Licencias](https://github.com/diegojimeno97/PracticaGrafica/wiki/License)
+5. [Licencias y Agradecimientos](https://github.com/diegojimeno97/PracticaGrafica/wiki/License)
