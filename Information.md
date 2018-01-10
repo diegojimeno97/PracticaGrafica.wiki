@@ -1,3 +1,5 @@
+# Instalación
+
 # Instrucciones de uso:
 Algunos de los comandos más importantes que realiza el juego
 
