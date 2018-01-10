@@ -4,6 +4,7 @@ El juego consiste en un escenario de ambientación medieval/renacentista, donde 
 La escena es un pequeño poblado dentro de una muralla, y con un pequeño bosque.
 
 # ¿Cómo se hizo?
+El proyecto se ha dividido en dos partes Blender y Maratis.
 ## Blender
 Al incio del proyecto, la intención era crear nuestros propios modelos e introducirlos en el motor de Maratis, pero tras un periodo de aprendizaje de Blender, y darnos cuenta lo costoso que era, descubrimos que no era viable hacer la totalidad de los modelos desde el inicio.
 Los modelos 3D, fueron seleccionados de Internet, de páginas que suministraban modelos con licencias de uso libre.
