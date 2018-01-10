@@ -20,7 +20,8 @@ El motor de juego Maratis y sus peculiaridades, nos dieron los problemas con las
 
 Algunas de las tareas más relevantes fueron:
 ### Exportación de los diferentes modelos a Maratis
-#### Características de los objetos
+Los modelos fueron importados a Maratis y adaptados, puesto que al tener todos ellos texturas debían de tener las rutas relativas adecuadas para la representación de los materiales. Para importar las mallas se debe de añadir a maps todas las texturas (se han organizado por carpetas) y a mesh todas las mallas.
+
 #### Orden y compatibilidad de las capas
 Las capas deben de estar en este orden para una correcta exportación de los modelos:
 1. **Difusse (d):** Es la capa encargada de detallar el color principal del objeto
@@ -32,7 +33,7 @@ Las capas deben de estar en este orden para una correcta exportación de los mod
 **LAS CAPAS DEBEN DE ESTAR EN EL MISMO ORDEN EXPUESTO PARA EVITAR INCOMPATIBILIDADES BLENDER/MARATIS**
 
 ### Agrupación de todos los modelos creando el escenario
-Los modelos fueron importados a Maratis y adaptados, puesto que al tener todos ellos texturas debían de tener las rutas relativas adecuadas para la representación de los materiales.
+
 
 ### Jugador
 Una vez solventados todos los problemas de modelado y texturización, se intentó realizar un personaje articulado que se desplazara por el entorno, se comprobó la dificultad, no solo de modelar los huesos, unirlos al propio modelo y que este realizara movimientos, si no que en conjunto se viera natural para el jugador y adaptado a su propio entorno (movimiento de ropa). Resultó imposible de realizar movimientos tan complejos y se desechó la idea de mostrar un personaje principal.
@@ -43,13 +44,13 @@ Para realizar el movimiento en realidad lo que se desplaza es el objeto "Jugador
 ![Diagrama UML](https://i.imgur.com/0ABOLZq.png)
 
 ### Limitaciones en el mapa
+Alrededor del mapa se ha bloqueado el acceso a los lugares que se consideran lejanos para mostrar cierta distancia con el fondo. Son bloques en los que si se entra en contacto con ellos el editor da un efecto de niebla y cuando se aleja desaparece. La niebla en realidad es un efecto de la cámara, que hace que se vea el entorno de diferente forma, según el tiempo en el que se esté en contacto con el bloque aumentará más la niebla hasta alcanzar un cierto límite (se sigue una proporción lineal)
 
 ### Ciclo día y noche
+Se ha hecho un procedimiento para realizar todas las transiciones entre el día y la noche. En dicho procedimiento se pasa por parámetro el rgb actual, la suma que se quiere alcanzar de rgb y la hora desde la que se empieza. El procedimiento se encargará de devolver un array de valores que se utilizará para dar la luz deseada al foco.
 
 ### Sonidos
-
-
-
+Los sonidos se ejecutan de cada minuto, de forma alternada. Cada sonido está almacenado en formato en la carpeta sounds. Dependiendo del ciclo de dia o de noche se cambiará el sonido (se hace a la hora de detallar si es de día o de noche)
 
 # Fuentes de información utilizadas
 Aquí se describen los estándares a seguir en el proyecto. Además se incluyen algunos enlaces utilizados para realizar dicho proyecto (videotutoriales, wikis,...).
@@ -83,13 +84,8 @@ Algunos recursos importantes para la realización de las diferentes mallas
 - [textures.com](https://www.textures.com/)
 - [textureking.com](https://www.textureking.com/)
 
-
-
-
 # Programas Utilizados
 - Manatis 3D: http://www.maratis3d.org/?page_id=57
 - Blender: https://www.blender.org/download/
 - Add-ons para Blender: https://goo.gl/zSfFLR
 - GIMP: https://portableapps.com/apps/graphics_pictures/gimp_portable
-- Insane Bump: http://registry.gimp.org/node/28638
-  
