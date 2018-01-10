@@ -1,6 +1,14 @@
-# Instalación
+# Ejecución del programa
+En cada release está disponible cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego se deberá:
+* GNU/Linux: Se debe de ejecutar setup.sh desde el terminal
+* Windows: Simplemente se debe de ejecutar sobre setup.cmd (no es necesario realizar ninguna acción)
+* macOS: Se debe de ejcutar setup.sh desde el terminal
 
-# Instrucciones de uso:
+Este programa es portable, lo que significa que no modifica ni altera **ningún** registro y **no** requiere instalación/desinstalación puesto que los ficheros que se descargan son simplemente ejecutados.
+
+Nota: Si aparece en la ventanas de comandos aparece alguna advertencia (TiXmlDocument load failed), se trata de un error al cargar los objetos y texturas puesto que el interpretador esta intentando buscar los modelos sin estos haberse descomprimido y almacenado en la memoria.
+
+# Instrucciones del juego
 Algunos de los comandos más importantes que realiza el juego
 
 <kbd>Esc</kbd>: Salir del juego
