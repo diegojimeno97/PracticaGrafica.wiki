@@ -1,3 +1,5 @@
+# Licencias
+
 * Ángel: https://graphics.stanford.edu/projects/mich/mgantry-in-lab/mgantry-in-lab.html
     by University of Stanford
 * Catedral: https://www.blendswap.com/blends/view/75990
@@ -13,3 +15,6 @@
     by Alan Sha Salim (alanthegamer)
 * Muralla:
 * Precipicio:
+
+# Especial agradecimiento
+
