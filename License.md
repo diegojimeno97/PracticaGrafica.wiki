@@ -18,4 +18,4 @@
     by Alan Sha Salim (alanthegamer)
 
 # Especial agradecimiento
-https://blender3drecursos.wordpress.com/
+GiudanSky: http://giudansky.com/
