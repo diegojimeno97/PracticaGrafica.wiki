@@ -40,7 +40,6 @@ Para realizar el movimiento en realidad lo que se desplaza es el objeto "Jugador
 
 ![Diagrama UML](https://i.imgur.com/0ABOLZq.png)
 
-
 ### Limitaciones en el mapa
 Alrededor del mapa se ha bloqueado el acceso a los lugares que se consideran lejanos para mostrar cierta distancia con el fondo. Son bloques en los que si se entra en contacto con ellos el editor da un efecto de niebla y cuando se aleja desaparece. La niebla en realidad es un efecto de la cámara, que hace que se vea el entorno de diferente forma, según el tiempo en el que se esté en contacto con el bloque aumentará más la niebla hasta alcanzar un cierto límite (se sigue una proporción lineal)
 
@@ -74,7 +73,7 @@ Para guiarnos en esta tarea utilizaremos diferentes tutoriales/wikis:
 - [Blender y Yafray: Aprende en 24h Blender y Yafray. Diseño Gráfico 3D con Software Libre](http://www.esi.uclm.es/www/cglez/downloads/blender/24hBlenderYafray.pdf)
 
 ## Lista de atajos Blender
-![Lista de atajos Blender](https://blender3drecursos.files.wordpress.com/2015/07/blender3d-shortcuts-infographic.png)
+[![Lista de atajos Blender](https://i.imgur.com/CcxhymS.png)](https://blender3drecursos.files.wordpress.com/2015/07/blender3d-shortcuts-infographic.png)
 
 # Recursos
 Algunos recursos importantes para la realización de las diferentes mallas
