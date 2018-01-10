@@ -5,4 +5,4 @@ Bienvenido a la Wiki de nuestra proyecto. Puede visitar las siguientes páginas,
 4. [Descargas](https://github.com/diegojimeno97/PracticaGrafica/wiki/Downloads)
 5. [Licencias](https://github.com/diegojimeno97/PracticaGrafica/wiki/License)
 
-Estas páginas estan siempre disponibles en la barra derecha.
+Estas páginas estan disponibles en la barra al lado derecho de la página.
