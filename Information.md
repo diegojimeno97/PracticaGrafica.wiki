@@ -1,5 +1,5 @@
 # Ejecución del programa
-En cada release está disponible cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego se deberá ejecutar (doble click) setup.cmd, o ejecutar desde el terminal si se trata de setup.sh.
+En cada release está disponible cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego se deberá ejecutar (doble click) **setup.cmd**, o ejecutar desde el terminal si se trata de **setup.sh**.
 
 Este programa es portable, lo que significa que no modifica ni altera **ningún** registro y **no** requiere instalación/desinstalación puesto que los ficheros que se descargan son simplemente ejecutados.
 
