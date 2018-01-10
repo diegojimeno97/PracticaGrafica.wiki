@@ -73,7 +73,7 @@ Para guiarnos en esta tarea utilizaremos diferentes tutoriales/wikis:
 - [Blender y Yafray: Aprende en 24h Blender y Yafray. Diseño Gráfico 3D con Software Libre](http://www.esi.uclm.es/www/cglez/downloads/blender/24hBlenderYafray.pdf)
 
 ## Lista de atajos Blender
-[![Lista de atajos Blender](https://i.imgur.com/CcxhymS.png)](https://blender3drecursos.files.wordpress.com/2015/07/blender3d-shortcuts-infographic.png)
+[![Lista de atajos Blender](https://i.imgur.com/fsinoRk.png)](https://blender3drecursos.files.wordpress.com/2015/07/blender3d-shortcuts-infographic.png)
 
 # Recursos
 Algunos recursos importantes para la realización de las diferentes mallas
