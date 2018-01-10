@@ -38,8 +38,9 @@ Los modelos fueron importados a Maratis y adaptados, puesto que al tener todos e
 Una vez solventados todos los problemas de modelado y texturización, se intentó realizar un personaje articulado que se desplazara por el entorno, se comprobó la dificultad, no solo de modelar los huesos, unirlos al propio modelo y que este realizara movimientos, si no que en conjunto se viera natural para el jugador y adaptado a su propio entorno (movimiento de ropa). Resultó imposible de realizar movimientos tan complejos y se desechó la idea de mostrar un personaje principal.
 
 ### Movimiento del jugador
-Para realizar el movimiento 
-![Diagrama UML](https://i.imgur.com/awybKIK.png)
+Para realizar el movimiento en realidad lo que se desplaza es el objeto "Jugador", ese objeto, por herecia, desplaza a la cabeza y a su vez, por herencia, desplaza la cámara. Cuando se rota se gira en el eje de las Y (horizonte) se rota todo el cuerpo. Sin embargo cuando se rota sobre el eje de las X (tangente del horizonte) se desplaza la cabeza y con ella la cámara.
+
+![Diagrama UML](https://i.imgur.com/0ABOLZq.png)
 
 ### Limitaciones en el mapa
 
