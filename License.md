@@ -1,4 +1,5 @@
-* Ángel: https://graphics.stanford.edu/projects/mich/mgantry-in-lab/mgantry-in-lab.html by University of Stanford
+* Ángel: https://graphics.stanford.edu/projects/mich/mgantry-in-lab/mgantry-in-lab.html
+    by University of Stanford
 * Catedral: https://www.blendswap.com/blends/view/75990
     by Daniel74
 * Casa1: 
@@ -10,3 +11,5 @@
     by rezashams (rezashams313)
 * Árbol2: https://free3d.com/3d-model/a-tree-88011.html
     by Alan Sha Salim (alanthegamer)
+* Muralla:
+* Precipicio:
