@@ -1,9 +1,11 @@
 # Ejecución del programa
-En cada release está disponible cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego se deberá ejecutar (doble click) **setup.cmd**, o ejecutar desde el terminal si se trata de **setup.sh**.
+Está disponible en [este enlace](https://github.com/diegojimeno97/PracticaGrafica/releases) cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego depende de la version del sistema que estés usando:
+* setup.cmd: Se deberá hacer un doble click
+* setup.sh: Ejecutar desde el terminal el fichero
 
 Este programa es portable, lo que significa que no modifica ni altera **ningún** registro y **no** requiere instalación/desinstalación puesto que los ficheros que se descargan son simplemente ejecutados.
 
-**Nota:** Si en la ventana de comandos aparece alguna advertencia (TiXmlDocument load failed), se trata de un error al cargar los objetos y texturas puesto que el interpretador esta intentando buscar los modelos sin estos haberse descomprimido y almacenado en la memoria.
+**Nota:** Si en la ventana de comandos aparece alguna advertencia (TiXmlDocument load failed), se trata de un error al cargar los objetos y texturas puesto que el interprete está intentando buscar los modelos sin estos haberse descomprimido y almacenado en la memoria.
 
 # Instrucciones del juego
 Algunos de los comandos más importantes que realiza el juego
