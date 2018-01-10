@@ -1,5 +1,6 @@
 A rasgos generales, describiremos el proceso que seguimos a lo largo del proyecto hasta su finalización con los tiempos estimados:
 - Durante el primer mes, septiembre de 2017, valoramos sobre la temática y la herramienta con la que desarrollar el proyecto. Al final nos decantamos por Blender por la gran cantidad de tutoriales, y por Maratis, debido a que era completamente libre.
+La planificación que hicimos se corresponde con lo que encontramos [aquí](https://github.com/diegojimeno97/PracticaGrafica/projects/)
 - El mes de octubre nos dedicamos a aprender modelado de Blender.
 - El mes de noviembre lo dedicamos a la búsqueda de modelos y aprendizaje de Maratis.
 - Durante diciembre y principios de enero, nos dedicamos a exportar y juntar los modelos bajo el mismo escenario, realizamos toda la parte de programación en Lua y en definitiva se acabó el proyecto.
