@@ -1,1 +1,3 @@
-dda
+* GNU/Linux
+* Windows
+* macOS
