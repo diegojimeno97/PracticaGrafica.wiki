@@ -16,9 +16,9 @@ El uso de modelos externos no fue fácil debido a las exigencias de Maratis, y h
 El entorno (suelo, cielo, y limitaciones de áreas) fué hecho completamente desde el inicio en blender, con sus correspondientes texturas. 
 
 ## Maratis
-El motor de juego Maratis y sus peculiaridades, nos dieron los problemas con las texturas mencionados anteriormente, que hacían que los modelos se viesen completamente opacos, oscuros, y que reflejaran la luz. Alguna de las restricciones más importates con las mallas creadas en Blender se encuentran disponibles [aqui](http://www.maratis3d.org/?p=277).
+El motor de juego Maratis y sus peculiaridades, nos dieron los problemas con las texturas mencionadas anteriormente, que hacían que los modelos se viesen completamente opacos, oscuros, y que reflejaran la luz. Alguna de las restricciones más importantes con las mallas creadas en Blender se encuentran disponibles [aqui](http://www.maratis3d.org/?p=277).
 
-Preparamos las siguientes características:
+Algunas de las tareas más relevantes fueron:
 ### Exportación de los diferentes modelos a Maratis
 Las capas deben de estar en este orden para una correcta exportación de los modelos:
 1. **Difusse (d):** Es la capa encargada de detallar el color principal del objeto
