@@ -75,14 +75,12 @@ Para guiarnos en esta tarea utilizaremos diferentes tutoriales/wikis:
 ## Lista de atajos Blender
 [![Lista de atajos Blender](https://i.imgur.com/fsinoRk.png)](https://blender3drecursos.files.wordpress.com/2015/07/blender3d-shortcuts-infographic.png)
 
-# Recursos
-Algunos recursos importantes para la realización de las diferentes mallas
-## Texturas
-- [textures.com](https://www.textures.com/)
-- [textureking.com](https://www.textureking.com/)
-
 # Programas Utilizados
 - Manatis 3D: http://www.maratis3d.org/?page_id=57
 - Blender: https://www.blender.org/download/
 - Add-ons para Blender: https://goo.gl/zSfFLR
 - GIMP: https://portableapps.com/apps/graphics_pictures/gimp_portable
+
+## Texturas
+- [textures.com](https://www.textures.com/)
+- [textureking.com](https://www.textureking.com/)
