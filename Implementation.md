@@ -22,7 +22,7 @@ Algunas de las tareas más relevantes fueron:
 ### Exportación de los diferentes modelos a Maratis
 Los modelos fueron importados a Maratis y adaptados, puesto que al tener todos ellos texturas debían de tener las rutas relativas adecuadas para la representación de los materiales. Para importar las mallas se debe de añadir a maps todas las texturas (se han organizado por carpetas) y a mesh todas las mallas.
 
-#### Orden y compatibilidad de las capas
+### Orden y compatibilidad de las capas
 Las capas deben de estar en este orden para una correcta exportación de los modelos:
 1. **Difusse (d):** Es la capa encargada de detallar el color principal del objeto
 2. **Specular:** Determina el brillo o la oscuridad del objeto en los diferentes puntos de la textura. (Una piedra y un cristal, poseen diferentes niveles de reflejo, no tiene que ver con la forma en sí, si no con el material usado)
@@ -31,9 +31,6 @@ Las capas deben de estar en este orden para una correcta exportación de los mod
 5. **Displacement (h):** No usaremos esta capa.
 
 **LAS CAPAS DEBEN DE ESTAR EN EL MISMO ORDEN EXPUESTO PARA EVITAR INCOMPATIBILIDADES BLENDER/MARATIS**
-
-### Agrupación de todos los modelos creando el escenario
-
 
 ### Jugador
 Una vez solventados todos los problemas de modelado y texturización, se intentó realizar un personaje articulado que se desplazara por el entorno, se comprobó la dificultad, no solo de modelar los huesos, unirlos al propio modelo y que este realizara movimientos, si no que en conjunto se viera natural para el jugador y adaptado a su propio entorno (movimiento de ropa). Resultó imposible de realizar movimientos tan complejos y se desechó la idea de mostrar un personaje principal.
