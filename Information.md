@@ -1,5 +1,5 @@
 # Ejecución del programa
-Está disponible en [este enlace](https://github.com/diegojimeno97/PracticaGrafica/releases) cada una de las diferentes versiones disponibles del juego (GNU/Linux, Windows, macOS). Para ejecutar el juego depende de la version del sistema que estés usando:
+Está disponible en [este enlace](https://github.com/diegojimeno97/PracticaGrafica/releases) cada una de las diferentes versiones disponibles del juego (Windows, macOS). Para ejecutar el juego depende de la version del sistema que estés usando:
 * setup.cmd: Se deberá hacer un doble click
 * setup.sh: Ejecutar desde el terminal el fichero
 
